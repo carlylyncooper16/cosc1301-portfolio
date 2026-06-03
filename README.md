@@ -8,5 +8,6 @@ My name is Carly Cooper and I am enrolled in TCC to do the EMT program so I can 
 ## Course Goals
 - Goal 1: One goal I have is to become better at using excel.
 - Goal 2: Another goal I have is to overall become better with technology.
-                      
+                     
 ## Labs & Projects
+---
